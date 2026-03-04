@@ -2,7 +2,7 @@
 
 A smart ticket management system that uses AI to automatically categorize, prioritize, and assign support tickets to the most appropriate moderators.
 
-## 🚀 Features
+##  Features
 
 - **AI-Powered Ticket Processing**
 
@@ -28,7 +28,7 @@ A smart ticket management system that uses AI to automatically categorize, prior
   - Automated email notifications
   - Asynchronous ticket processing
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Backend**: Node.js with Express
 - **Database**: MongoDB
@@ -38,14 +38,14 @@ A smart ticket management system that uses AI to automatically categorize, prior
 - **Email**: Nodemailer with Mailtrap
 - **Development**: Nodemon for hot reloading
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js (v14 or higher)
 - MongoDB
 - Google Gemini API key
 - Mailtrap account (for email testing)
 
-## ⚙️ Installation
+##  Installation
 
 1. **Clone the repository**
 
