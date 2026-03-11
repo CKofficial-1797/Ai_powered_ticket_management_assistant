@@ -65,10 +65,10 @@ A smart ticket management system that uses AI to automatically categorize, prior
 
    ```env
    # MongoDB
-   MONGO_URI=your_mongodb_uri
+   - MONGO_URI=your_mongodb_uri
 
    # JWT
-   JWT_SECRET=your_jwt_secret
+   - JWT_SECRET=your_jwt_secret
 
    # Email (Mailtrap)
    MAILTRAP_SMTP_HOST=your_mailtrap_host
